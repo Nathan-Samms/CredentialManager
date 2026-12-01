@@ -1,7 +1,31 @@
-# IntelliJ
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+.venv/
+vendor/
+
+# Build & Compiled
+build/
+dist/
+target/
+*.class
+*.o
+__pycache__/
+
+# IDEs & Editors
 .idea/
 *.iml
+.vscode/
 
-# Vault files TBA
-vault.dat
-*.dat.tmp
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.tmp
